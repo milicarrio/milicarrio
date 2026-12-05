@@ -32,6 +32,7 @@ Busco una **pasantía o puesto trainee en IT**, en Córdoba o remoto / part-time
 
 **Backend y frontend**
 
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white)
@@ -41,6 +42,7 @@ Busco una **pasantía o puesto trainee en IT**, en Córdoba o remoto / part-time
 
 **Bases de datos**
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![H2](https://img.shields.io/badge/H2-1F4E79?style=for-the-badge)
@@ -54,6 +56,7 @@ Busco una **pasantía o puesto trainee en IT**, en Córdoba o remoto / part-time
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
@@ -96,17 +99,23 @@ Aplicación web full-stack para **gestionar préstamos de equipamiento**: alta, 
 
 <br/>
 
-<img src="assets/proyectos/bicibike.svg" alt="Bicibike" width="100%"/>
+<a href="https://github.com/milicarrio/Bicibike-carreras-de-ciclismo-"><img src="assets/proyectos/bicibike.svg" alt="Bicibike" width="100%"/></a>
 
-Sistema full-stack con APIs REST desarrollado en equipo como trabajo práctico integrador.
+Backend para **organizar carreras de ciclismo urbanas**: publicación de carreras y recorridos, inscripción de ciclistas con categoría y dorsal, pago online, cronometraje automático por chip y publicación de resultados. Trabajo integrador grupal de Backend de Aplicaciones (UTN FRC).
 
-- Mi aporte: **diseño del sistema** y **defensa oral** del proyecto ante la cátedra.
-- Backend en Node.js + Express + Sequelize, frontend en React y autenticación con **Keycloak**.
+- Mi aporte: **análisis y diseño del sistema** y **defensa oral** del proyecto ante la cátedra.
+- **Arquitectura de microservicios**: 4 servicios Spring Boot (carreras, inscripciones, pagos y resultados) detrás de un **API Gateway**, cada uno con su propia base PostgreSQL.
+- Seguridad con **Keycloak**: usuarios, roles y tokens JWT validados en el gateway.
+- Pagos con **Mercado Pago** (modo prueba) confirmados por webhook; rutas y distancias calculadas con OSRM.
+- Todo levanta con **Docker Compose**; flujo completo probado con una colección de **Postman** y tests unitarios en el build.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white)
 
 <br/>
 
