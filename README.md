@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Milagros Carrió - Backend, Java, Node.js, IA" width="100%"/>
+<img src="assets/header.svg" alt="Milagros Carrió · Backend Developer en formación" width="100%"/>
 
-# Hola, soy Milagros 👋
+<img src="assets/terminal.svg" alt="Terminal con whoami, stack, proyectos y estado" width="100%"/>
 
-**Estudiante de Ingeniería en Sistemas de Información (UTN) · Córdoba, Argentina**
-
-Backend · Java · Node.js · IA
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milagros-carrio)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:milicarrio75@gmail.com)
@@ -16,15 +14,15 @@ Backend · Java · Node.js · IA
 
 ---
 
-## Sobre mí
+## 👩‍💻 Sobre mí
 
-Estudio Ingeniería en Sistemas de Información en la UTN y me interesa sobre todo el **desarrollo backend**: diseñar APIs, modelar bases de datos y armar sistemas que resuelvan problemas concretos. También me atrae la **inteligencia artificial**, que quiero profundizar a partir de 2027.
+Estudio **Ingeniería en Sistemas de Información en la UTN FRC** y me enfoco en el **desarrollo backend**: diseñar APIs, modelar bases de datos y escribir reglas de negocio claras y testeadas. También me atrae la **inteligencia artificial**, que voy a profundizar a partir de 2027.
 
-Actualmente busco una **pasantía o puesto trainee en IT** (Córdoba, o remoto / part-time para combinarlo con la cursada).
+Busco una **pasantía o puesto trainee en IT**, en Córdoba o remoto / part-time para combinarlo con la cursada.
 
 ---
 
-## Stack
+## 🧰 Stack
 
 **Lenguajes**
 
@@ -40,7 +38,6 @@ Actualmente busco una **pasantía o puesto trainee en IT** (Córdoba, o remoto /
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 
 **Bases de datos**
 
@@ -48,43 +45,85 @@ Actualmente busco una **pasantía o puesto trainee en IT** (Córdoba, o remoto /
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![H2](https://img.shields.io/badge/H2-1F4E79?style=for-the-badge)
 
-**Seguridad y herramientas**
+**Testing, seguridad y herramientas**
 
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![WSL](https://img.shields.io/badge/WSL2-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ---
 
-## Proyectos
+## 🚀 Proyectos
 
-### 🛒 [Cuotify](https://github.com/milicarrio/cuotify)
-Comparador de beneficios de tarjetas y billeteras virtuales en comercios de Córdoba: te dice con qué medio de pago conviene comprar en cada lugar.
+<a href="https://github.com/milicarrio/cuotify"><img src="assets/proyectos/cuotify.svg" alt="Cuotify" width="100%"/></a>
 
-`Java` · *en desarrollo*
+Compara los beneficios de **tarjetas y billeteras virtuales en comercios de Córdoba** y te dice con qué medio de pago conviene comprar: descuento o cuotas sin interés.
 
-### 🎓 TPI · Desarrollo de Software
-Trabajo práctico grupal de la materia Desarrollo de Software (UTN).
+- Pasa las cuotas a **valor presente** con una tasa mensual configurable, así la comparación con el descuento es justa.
+- **Arquitectura en capas** (dominio, aplicación, infraestructura) con reglas verificadas por **ArchUnit** en cada build.
+- Dominio modelado con **records inmutables**, **sealed interfaces** y `BigDecimal` para el dinero; datos cargados desde CSV.
+- Próximos pasos: API REST con Spring Boot, PostgreSQL en Docker y CI con GitHub Actions.
 
-`Java` · [ver repositorio](https://github.com/milicarrio/solicitudes-equipamiento)
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
+![ArchUnit](https://img.shields.io/badge/ArchUnit-4B5563?style=flat-square)
+![Estado](https://img.shields.io/badge/en_desarrollo-22c55e?style=flat-square)
 
-### 🚲 Bicibike - TPI · Backend de Aplicaciones
-Aplicación full-stack con APIs REST: backend en Node.js + Express + Sequelize, frontend en React y autenticación con Keycloak. Mi aporte fue el **diseño del sistema** y la **defensa oral** ante la cátedra.
+<br/>
 
-`Node.js` · `Express` · `Sequelize` · `React` · `Keycloak`
+<a href="https://github.com/milicarrio/solicitudes-equipamiento"><img src="assets/proyectos/solicitudes.svg" alt="Solicitudes de Equipamiento" width="100%"/></a>
 
-### ☕ Aplicaciones Java orientadas a objetos
-Trabajos de cursada con Maven, Lombok, pruebas unitarias con JUnit y procesamiento de streams CSV.
+Aplicación web full-stack para **gestionar préstamos de equipamiento**: alta, aprobación, rechazo, devolución y cancelación de solicitudes. Trabajo final grupal de Desarrollo de Software (UTN FRC).
 
-`Java` · `Maven` · `JUnit`
+- API REST en capas (rutas, controladores, servicios, modelos) con **Node.js, Express y Sequelize**.
+- Autenticación con **JWT** y contraseñas hasheadas con bcrypt; **tres roles** (usuario, encargado y admin) con permisos distintos.
+- Control de disponibilidad que **impide préstamos superpuestos** sobre el mismo equipo.
+- Tests de la API con **Jest y Supertest**; trabajo en equipo con ramas por feature y pull requests.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+
+<br/>
+
+<img src="assets/proyectos/bicibike.svg" alt="Bicibike" width="100%"/>
+
+Sistema full-stack con APIs REST desarrollado en equipo como trabajo práctico integrador.
+
+- Mi aporte: **diseño del sistema** y **defensa oral** del proyecto ante la cátedra.
+- Backend en Node.js + Express + Sequelize, frontend en React y autenticación con **Keycloak**.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+
+<br/>
+
+<img src="assets/proyectos/java-oo.svg" alt="Aplicaciones Java orientadas a objetos" width="100%"/>
+
+Aplicaciones de cursada modeladas con programación orientada a objetos.
+
+- Procesamiento de archivos CSV con **Stream API**.
+- Pruebas unitarias con **JUnit** y proyectos gestionados con **Maven** y Lombok.
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
 
 ---
 
-## Qué estoy aprendiendo
+## 📚 Qué estoy aprendiendo
 
 - Backend con **Java y microservicios** (electiva de Backend de Aplicaciones)
 - Diseño de sistemas y modelado con UML
@@ -93,7 +132,7 @@ Trabajos de cursada con Maven, Lombok, pruebas unitarias con JUnit y procesamien
 
 ---
 
-## Actividad
+## 📈 Actividad
 
 <div align="center">
 
