@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Milagros Carrió - Backend, Java, Node.js, IA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="900" height="220" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .title { font: 700 48px 'Segoe UI', Helvetica, Arial, sans-serif; fill: url(#title); animation: rise 1.2s ease-out both; }
+    .sub { font: 400 22px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c7d2fe; opacity: 0; animation: cycle 9s infinite; }
+    .s2 { animation-delay: 3s; }
+    .s3 { animation-delay: 6s; }
+    .tag { font: 400 15px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #a5b4fc; animation: rise 1.6s ease-out both; }
+    .orb { animation: float 7s ease-in-out infinite; }
+    .o2 { animation-duration: 9s; animation-delay: -3s; }
+    .o3 { animation-duration: 11s; animation-delay: -6s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes cycle { 0% { opacity: 0; } 6% { opacity: 1; } 30% { opacity: 1; } 36% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-18px); } }
+  </style>
+  <g clip-path="url(#round)">
+    <rect width="900" height="220" fill="url(#bg)"/>
+    <circle class="orb" cx="780" cy="60" r="90" fill="#8b5cf6" opacity="0.22"/>
+    <circle class="orb o2" cx="690" cy="180" r="60" fill="#38bdf8" opacity="0.18"/>
+    <circle class="orb o3" cx="110" cy="190" r="70" fill="#a78bfa" opacity="0.18"/>
+    <text class="tag" x="60" y="62">&lt;/&gt; estudiante de Ingeniería en Sistemas · UTN Córdoba</text>
+    <text class="title" x="60" y="122">Milagros Carrió</text>
+    <text class="sub" x="60" y="165">Desarrollo backend con Java</text>
+    <text class="sub s2" x="60" y="165">APIs REST con Node.js y Express</text>
+    <text class="sub s3" x="60" y="165">Cada vez más cerca de la IA</text>
+  </g>
+</svg>
