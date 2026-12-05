@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" alt="Milagros Carrió · Backend Developer en formación" width="100%"/>
 
-<img src="assets/terminal.svg" alt="Terminal con whoami, stack, proyectos y estado" width="100%"/>
+<img src="assets/terminal-v2.svg" alt="Terminal con whoami, stack, proyectos y estado" width="100%"/>
 
 <br/>
 
@@ -99,7 +99,7 @@ Aplicación web full-stack para **gestionar préstamos de equipamiento**: alta, 
 
 <br/>
 
-<a href="https://github.com/milicarrio/Bicibike-carreras-de-ciclismo-"><img src="assets/proyectos/bicibike.svg" alt="Bicibike" width="100%"/></a>
+<a href="https://github.com/milicarrio/Bicibike-carreras-de-ciclismo-"><img src="assets/proyectos/bicibike-carreras.svg" alt="Bicibike" width="100%"/></a>
 
 Backend para **organizar carreras de ciclismo urbanas**: publicación de carreras y recorridos, inscripción de ciclistas con categoría y dorsal, pago online, cronometraje automático por chip y publicación de resultados. Trabajo integrador grupal de Backend de Aplicaciones (UTN FRC).
 
