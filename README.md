@@ -68,14 +68,22 @@ Busco una **pasantía o puesto trainee en IT**, en Córdoba o remoto / part-time
 Compara los beneficios de **tarjetas y billeteras virtuales en comercios de Córdoba** y te dice con qué medio de pago conviene comprar: descuento o cuotas sin interés.
 
 - Pasa las cuotas a **valor presente** con una tasa mensual configurable, así la comparación con el descuento es justa.
+- **API REST con Spring Boot**, documentada con **OpenAPI/Swagger**; datos en **PostgreSQL** (con Flyway) o en CSV, sin cambiar el dominio.
 - **Arquitectura en capas** (dominio, aplicación, infraestructura) con reglas verificadas por **ArchUnit** en cada build.
-- Dominio modelado con **records inmutables**, **sealed interfaces** y `BigDecimal` para el dinero; datos cargados desde CSV.
-- Próximos pasos: API REST con Spring Boot, PostgreSQL en Docker y CI con GitHub Actions.
+- Dominio modelado con **records inmutables**, **sealed interfaces** y `BigDecimal` para el dinero.
+- Tests con **JUnit y Testcontainers** (Postgres real); **CI con GitHub Actions** y despliegue continuo en **Render**.
+- Usa **promociones reales de supermercados de Córdoba** (Mercado Pago y Naranja X), relevadas a mano con su fuente y fecha.
+
+🔗 **[Probalo online](https://cuotify-haer.onrender.com/)** · [Swagger UI](https://cuotify-haer.onrender.com/swagger-ui.html) · la primera carga puede tardar unos 30 segundos.
 
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
 ![ArchUnit](https://img.shields.io/badge/ArchUnit-4B5563?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 ![Estado](https://img.shields.io/badge/en_desarrollo-22c55e?style=flat-square)
 
 <br/>
