@@ -88,7 +88,7 @@ Compara los beneficios de **tarjetas y billeteras virtuales en comercios de Cór
 
 <br/>
 
-<a href="https://github.com/milicarrio/solicitudes-equipamiento"><img src="assets/proyectos/solicitudes.svg" alt="Solicitudes de Equipamiento" width="100%"/></a>
+<a href="https://github.com/milicarrio/TP-solucitudes-de-equipamiento-"><img src="assets/proyectos/solicitudes.svg" alt="Solicitudes de Equipamiento" width="100%"/></a>
 
 Aplicación web full-stack para **gestionar préstamos de equipamiento**: alta, aprobación, rechazo, devolución y cancelación de solicitudes. Trabajo final grupal de Desarrollo de Software (UTN FRC).
 
