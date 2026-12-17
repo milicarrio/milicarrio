@@ -75,6 +75,10 @@ Cursar 4.º año de la carrera y nuevas electivas.
 
 <img src="assets/divisor.svg" alt="" width="100%"/>
 
+<img src="assets/actividad.svg" alt="Mi actividad en GitHub en los últimos 30 días" width="100%"/>
+
+<img src="assets/divisor.svg" alt="" width="100%"/>
+
 <div align="center">
 
 ### ¿Charlamos?
