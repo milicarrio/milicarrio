@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/header.svg" alt="Milagros Carrió" width="100%"/>
+<img src="assets/header.svg" alt="Milagros Carrió · Ingeniera en formación" width="100%"/>
 </div>
 
 ## Hola, soy Mili 👋
@@ -10,9 +10,7 @@ Me gusta resolver **problemas reales**, para personas o para organizaciones. Est
 
 Busco una **pasantía o puesto trainee** en Córdoba o remoto, part-time.
 
-[LinkedIn](https://www.linkedin.com/in/milagros-carrio) · [Email](mailto:milicarrio75@gmail.com)
-
----
+<img src="assets/divisor.svg" alt="" width="100%"/>
 
 ## 🧭 Mi recorrido
 
@@ -22,33 +20,62 @@ Cada proyecto me dejó algo que usé en el siguiente.
 *TP final de Desarrollo de Software, en equipo.*
 **Lo que aprendí:** a organizar una API REST en capas, autenticación con JWT y roles, y a trabajar con ramas y pull requests.
 **Mi parte:** controllers y seed del backend, y el módulo completo de solicitudes en el frontend.
-`Node.js` `Express` `Sequelize` `React` `Jest`
+
+![Node.js](https://img.shields.io/badge/Node.js-3a271e?style=flat-square&logo=nodedotjs&logoColor=e9a23b)
+![Express](https://img.shields.io/badge/Express-3a271e?style=flat-square&logo=express&logoColor=e9a23b)
+![Sequelize](https://img.shields.io/badge/Sequelize-3a271e?style=flat-square&logo=sequelize&logoColor=e9a23b)
+![React](https://img.shields.io/badge/React-3a271e?style=flat-square&logo=react&logoColor=e9a23b)
+![Jest](https://img.shields.io/badge/Jest-3a271e?style=flat-square&logo=jest&logoColor=e9a23b)
 
 ### Agosto – septiembre 2026 · Aplicaciones Java orientadas a objetos
 *Trabajos de cursada.*
 **Lo que aprendí:** a modelar con objetos, procesar datos con Stream API y escribir tests con JUnit.
-`Java` `Maven` `JUnit`
+
+![Java](https://img.shields.io/badge/Java-3a271e?style=flat-square&logo=openjdk&logoColor=e9a23b)
+![Maven](https://img.shields.io/badge/Maven-3a271e?style=flat-square&logo=apachemaven&logoColor=e9a23b)
+![JUnit](https://img.shields.io/badge/JUnit-3a271e?style=flat-square&logo=junit5&logoColor=e9a23b)
 
 ### Octubre – noviembre 2026 · [Bicibike](https://github.com/milicarrio/Bicibike-carreras-de-ciclismo-)
 *Trabajo integrador de Backend de Aplicaciones, en equipo.*
 **Lo que aprendí:** a pensar un sistema grande antes de programarlo: dividirlo en microservicios, decidir quién se ocupa de qué y defender esas decisiones ante la cátedra.
 **Mi parte:** el análisis y el diseño del sistema, y la defensa oral.
-`Spring Boot` `PostgreSQL` `Keycloak` `Docker`
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3a271e?style=flat-square&logo=springboot&logoColor=e9a23b)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3a271e?style=flat-square&logo=postgresql&logoColor=e9a23b)
+![Keycloak](https://img.shields.io/badge/Keycloak-3a271e?style=flat-square&logo=keycloak&logoColor=e9a23b)
+![Docker](https://img.shields.io/badge/Docker-3a271e?style=flat-square&logo=docker&logoColor=e9a23b)
 
 ### Diciembre 2026 – hoy · [Cuotify](https://github.com/milicarrio/cuotify)
 *Mi primer proyecto propio, de punta a punta.*
 Nació de una pregunta que me hago en el súper: ¿conviene el descuento o las cuotas sin interés? Acá junté todo lo anterior: la API en capas del primer TP, el diseño pensado de Bicibike y los tests de las materias de Java. Lo sumé a algo nuevo para mí: ponerlo en producción.
 **Lo que estoy aprendiendo:** a tomar decisiones de diseño sola y documentar por qué (como usar `BigDecimal` para la plata), a medir antes de optimizar (bajé el arranque en Render de más de 3 minutos a unos 30 segundos) y a trabajar con datos reales de Córdoba.
 🔗 [Probalo online](https://cuotify-haer.onrender.com/) · [Swagger](https://cuotify-haer.onrender.com/swagger-ui.html)
-`Java 21` `Spring Boot` `PostgreSQL` `Testcontainers` `GitHub Actions` `Render`
+
+![Java 21](https://img.shields.io/badge/Java_21-3a271e?style=flat-square&logo=openjdk&logoColor=e9a23b)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3a271e?style=flat-square&logo=springboot&logoColor=e9a23b)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3a271e?style=flat-square&logo=postgresql&logoColor=e9a23b)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-3a271e?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-3a271e?style=flat-square&logo=githubactions&logoColor=e9a23b)
+![Render](https://img.shields.io/badge/Render-3a271e?style=flat-square&logo=render&logoColor=e9a23b)
 
 ### 2027 · Lo que viene
 Cursar 4.º año de la carrera y nuevas electivas.
 
 **Meta:** estudiar una licenciatura complementaria en **inteligencia artificial**.
 
----
+<img src="assets/divisor.svg" alt="" width="100%"/>
 
 <div align="center">
-Si querés charlar de backend, de proyectos o de alguna oportunidad, escribime. ✨
+
+### ¿Charlamos?
+
+Si tenés una oportunidad, un proyecto o simplemente querés hablar de backend, escribime.<br/>
+Me encanta conocer cómo otros piensan y arman sus sistemas.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/milagros-carrio"><img src="https://img.shields.io/badge/LinkedIn-3a271e?style=for-the-badge&logo=linkedin&logoColor=e9a23b" alt="LinkedIn"/></a>
+<a href="mailto:milicarrio75@gmail.com"><img src="https://img.shields.io/badge/Email-3a271e?style=for-the-badge&logo=gmail&logoColor=e9a23b" alt="Email"/></a>
+<a href="https://cuotify-haer.onrender.com/"><img src="https://img.shields.io/badge/Prob%C3%A1_Cuotify-e9a23b?style=for-the-badge&logo=render&logoColor=2b1d17" alt="Probá Cuotify"/></a>
+
 </div>
