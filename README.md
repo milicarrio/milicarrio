@@ -16,7 +16,7 @@ Busco una **pasantía o puesto trainee** en Córdoba o remoto, part-time.
 
 Cada proyecto me dejó algo que usé en el siguiente.
 
-### Mayo – junio 2026 · [Solicitudes de equipamiento](https://github.com/milicarrio/TP-solucitudes-de-equipamiento-)
+<a href="https://github.com/milicarrio/TP-solucitudes-de-equipamiento-"><img src="assets/recorrido/solicitudes.svg" alt="Mayo – junio 2026 · Solicitudes de equipamiento" width="100%"/></a>
 *TP final de Desarrollo de Software, en equipo.*
 
 **Lo que aprendí:** a organizar una API REST en capas, autenticación con JWT y roles, y a trabajar con ramas y pull requests.
@@ -29,7 +29,7 @@ Cada proyecto me dejó algo que usé en el siguiente.
 ![React](https://img.shields.io/badge/React-3a271e?style=flat-square&logo=react&logoColor=e9a23b)
 ![Jest](https://img.shields.io/badge/Jest-3a271e?style=flat-square&logo=jest&logoColor=e9a23b)
 
-### Agosto – septiembre 2026 · Aplicaciones Java orientadas a objetos
+<img src="assets/recorrido/java-oo.svg" alt="Agosto – septiembre 2026 · Aplicaciones Java orientadas a objetos" width="100%"/>
 *Trabajos de cursada.*
 
 **Lo que aprendí:** a modelar con objetos, procesar datos con Stream API y escribir tests con JUnit.
@@ -38,7 +38,7 @@ Cada proyecto me dejó algo que usé en el siguiente.
 ![Maven](https://img.shields.io/badge/Maven-3a271e?style=flat-square&logo=apachemaven&logoColor=e9a23b)
 ![JUnit](https://img.shields.io/badge/JUnit-3a271e?style=flat-square&logo=junit5&logoColor=e9a23b)
 
-### Octubre – noviembre 2026 · [Bicibike](https://github.com/milicarrio/Bicibike-carreras-de-ciclismo-)
+<a href="https://github.com/milicarrio/Bicibike-carreras-de-ciclismo-"><img src="assets/recorrido/bicibike.svg" alt="Octubre – noviembre 2026 · Bicibike" width="100%"/></a>
 *Trabajo integrador de Backend de Aplicaciones, en equipo.*
 
 **Lo que aprendí:** a pensar un sistema grande antes de programarlo: dividirlo en microservicios, decidir quién se ocupa de qué y defender esas decisiones ante la cátedra.
@@ -50,7 +50,7 @@ Cada proyecto me dejó algo que usé en el siguiente.
 ![Keycloak](https://img.shields.io/badge/Keycloak-3a271e?style=flat-square&logo=keycloak&logoColor=e9a23b)
 ![Docker](https://img.shields.io/badge/Docker-3a271e?style=flat-square&logo=docker&logoColor=e9a23b)
 
-### Diciembre 2026 – hoy · [Cuotify](https://github.com/milicarrio/cuotify)
+<a href="https://github.com/milicarrio/cuotify"><img src="assets/recorrido/cuotify.svg" alt="Diciembre 2026 – hoy · Cuotify" width="100%"/></a>
 *Mi primer proyecto propio, de punta a punta.*
 
 Nació de una pregunta que me hago en el súper: ¿conviene el descuento o las cuotas sin interés? Acá junté todo lo anterior: la API en capas del primer TP, el diseño pensado de Bicibike y los tests de las materias de Java. Lo sumé a algo nuevo para mí: ponerlo en producción.
@@ -66,7 +66,7 @@ Nació de una pregunta que me hago en el súper: ¿conviene el descuento o las c
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-3a271e?style=flat-square&logo=githubactions&logoColor=e9a23b)
 ![Render](https://img.shields.io/badge/Render-3a271e?style=flat-square&logo=render&logoColor=e9a23b)
 
-### 2027 · Lo que viene
+<img src="assets/recorrido/2027.svg" alt="2027 · Lo que viene" width="100%"/>
 Cursar 4.º año de la carrera y nuevas electivas.
 
 **Meta:** estudiar una licenciatura complementaria en **inteligencia artificial**.
