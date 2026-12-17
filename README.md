@@ -30,6 +30,7 @@ Cada proyecto me dejó algo que usé en el siguiente.
 ![Jest](https://img.shields.io/badge/Jest-3a271e?style=flat-square&logo=jest&logoColor=e9a23b)
 
 <img src="assets/recorrido/java-oo.svg" alt="Agosto – septiembre 2026 · Aplicaciones Java orientadas a objetos" width="100%"/>
+
 *Trabajos de cursada.*
 
 **Lo que aprendí:** a modelar con objetos, procesar datos con Stream API y escribir tests con JUnit.
@@ -67,6 +68,7 @@ Nació de una pregunta que me hago en el súper: ¿conviene el descuento o las c
 ![Render](https://img.shields.io/badge/Render-3a271e?style=flat-square&logo=render&logoColor=e9a23b)
 
 <img src="assets/recorrido/2027.svg" alt="2027 · Lo que viene" width="100%"/>
+
 Cursar 4.º año de la carrera y nuevas electivas.
 
 **Meta:** estudiar una licenciatura complementaria en **inteligencia artificial**.
