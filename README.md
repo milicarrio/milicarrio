@@ -18,7 +18,9 @@ Cada proyecto me dejó algo que usé en el siguiente.
 
 ### Mayo – junio 2026 · [Solicitudes de equipamiento](https://github.com/milicarrio/TP-solucitudes-de-equipamiento-)
 *TP final de Desarrollo de Software, en equipo.*
+
 **Lo que aprendí:** a organizar una API REST en capas, autenticación con JWT y roles, y a trabajar con ramas y pull requests.
+
 **Mi parte:** controllers y seed del backend, y el módulo completo de solicitudes en el frontend.
 
 ![Node.js](https://img.shields.io/badge/Node.js-3a271e?style=flat-square&logo=nodedotjs&logoColor=e9a23b)
@@ -29,6 +31,7 @@ Cada proyecto me dejó algo que usé en el siguiente.
 
 ### Agosto – septiembre 2026 · Aplicaciones Java orientadas a objetos
 *Trabajos de cursada.*
+
 **Lo que aprendí:** a modelar con objetos, procesar datos con Stream API y escribir tests con JUnit.
 
 ![Java](https://img.shields.io/badge/Java-3a271e?style=flat-square&logo=openjdk&logoColor=e9a23b)
@@ -37,7 +40,9 @@ Cada proyecto me dejó algo que usé en el siguiente.
 
 ### Octubre – noviembre 2026 · [Bicibike](https://github.com/milicarrio/Bicibike-carreras-de-ciclismo-)
 *Trabajo integrador de Backend de Aplicaciones, en equipo.*
+
 **Lo que aprendí:** a pensar un sistema grande antes de programarlo: dividirlo en microservicios, decidir quién se ocupa de qué y defender esas decisiones ante la cátedra.
+
 **Mi parte:** el análisis y el diseño del sistema, y la defensa oral.
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3a271e?style=flat-square&logo=springboot&logoColor=e9a23b)
@@ -47,8 +52,11 @@ Cada proyecto me dejó algo que usé en el siguiente.
 
 ### Diciembre 2026 – hoy · [Cuotify](https://github.com/milicarrio/cuotify)
 *Mi primer proyecto propio, de punta a punta.*
+
 Nació de una pregunta que me hago en el súper: ¿conviene el descuento o las cuotas sin interés? Acá junté todo lo anterior: la API en capas del primer TP, el diseño pensado de Bicibike y los tests de las materias de Java. Lo sumé a algo nuevo para mí: ponerlo en producción.
+
 **Lo que estoy aprendiendo:** a tomar decisiones de diseño sola y documentar por qué (como usar `BigDecimal` para la plata), a medir antes de optimizar (bajé el arranque en Render de más de 3 minutos a unos 30 segundos) y a trabajar con datos reales de Córdoba.
+
 🔗 [Probalo online](https://cuotify-haer.onrender.com/) · [Swagger](https://cuotify-haer.onrender.com/swagger-ui.html)
 
 ![Java 21](https://img.shields.io/badge/Java_21-3a271e?style=flat-square&logo=openjdk&logoColor=e9a23b)
@@ -74,8 +82,8 @@ Me encanta conocer cómo otros piensan y arman sus sistemas.
 
 <br/>
 
-<a href="https://www.linkedin.com/in/milagros-carrio"><img src="https://img.shields.io/badge/LinkedIn-3a271e?style=for-the-badge&logo=linkedin&logoColor=e9a23b" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/milagros-carrio"><img src="https://img.shields.io/badge/LinkedIn-3a271e?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2U5YTIzYiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn"/></a>
 <a href="mailto:milicarrio75@gmail.com"><img src="https://img.shields.io/badge/Email-3a271e?style=for-the-badge&logo=gmail&logoColor=e9a23b" alt="Email"/></a>
-<a href="https://cuotify-haer.onrender.com/"><img src="https://img.shields.io/badge/Prob%C3%A1_Cuotify-e9a23b?style=for-the-badge&logo=render&logoColor=2b1d17" alt="Probá Cuotify"/></a>
+<a href="https://cuotify-haer.onrender.com/"><img src="https://img.shields.io/badge/Prob%C3%A1_Cuotify-3a271e?style=for-the-badge&logo=render&logoColor=e9a23b" alt="Probá Cuotify"/></a>
 
 </div>
