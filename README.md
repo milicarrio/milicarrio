@@ -17,7 +17,7 @@ Busco una **pasantía o puesto trainee** en Córdoba o remoto, part-time.
 Cada proyecto me dejó algo que usé en el siguiente.
 
 <a href="https://github.com/milicarrio/TP-solucitudes-de-equipamiento-"><img src="assets/recorrido/solicitudes.svg" alt="Mayo – junio 2026 · Solicitudes de equipamiento" width="100%"/></a>
-*TP final de Desarrollo de Software, en equipo.*
+*TP final de Desarrollo de Software.*
 
 **Lo que aprendí:** a organizar una API REST en capas, autenticación con JWT y roles, y a trabajar con ramas y pull requests.
 
@@ -39,7 +39,7 @@ Cada proyecto me dejó algo que usé en el siguiente.
 ![JUnit](https://img.shields.io/badge/JUnit-3a271e?style=flat-square&logo=junit5&logoColor=e9a23b)
 
 <a href="https://github.com/milicarrio/Bicibike-carreras-de-ciclismo-"><img src="assets/recorrido/bicibike.svg" alt="Octubre – noviembre 2026 · Bicibike" width="100%"/></a>
-*Trabajo integrador de Backend de Aplicaciones, en equipo.*
+*Trabajo integrador de Backend de Aplicaciones.*
 
 **Lo que aprendí:** a pensar un sistema grande antes de programarlo: dividirlo en microservicios, decidir quién se ocupa de qué y defender esas decisiones ante la cátedra.
 
