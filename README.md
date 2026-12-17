@@ -77,8 +77,7 @@ Cursar 4.º año de la carrera y nuevas electivas.
 
 ### ¿Charlamos?
 
-Si tenés una oportunidad, un proyecto o simplemente querés hablar de backend, escribime.<br/>
-Me encanta conocer cómo otros piensan y arman sus sistemas.
+Si tenés una oportunidad, un proyecto o simplemente querés hablar de backend, escribime.
 
 <br/>
 
