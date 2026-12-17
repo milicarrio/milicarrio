@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="124" viewBox="0 0 1200 124" role="img" aria-label="OCT – NOV 2026 · Bicibike">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b1d17"/><stop offset="1" stop-color="#3a271e"/></linearGradient></defs>
+<rect x="0" y="8" width="1200" height="108" rx="14" fill="url(#bg)"/>
+<line x1="56" y1="0" x2="56" y2="62" stroke="#6b4a38" stroke-width="4"/><line x1="56" y1="62" x2="56" y2="124" stroke="#6b4a38" stroke-width="4"/><circle cx="56" cy="62" r="12" fill="#e9a23b"/>
+<text x="104" y="52" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" letter-spacing="1.5" fill="#e9a23b">OCT – NOV 2026</text>
+<text x="104" y="92" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#f7ead9">Bicibike</text>
+<rect x="1036.6" y="42" width="135.4" height="38" rx="19" fill="none" stroke="#6b4a38" stroke-width="1.5"/><text x="1104.3" y="69" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#cdb59b">en equipo</text>
+</svg>
