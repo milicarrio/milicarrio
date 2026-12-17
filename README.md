@@ -4,7 +4,7 @@
 
 ## Hola, soy Mili 👋
 
-Los sistemas me interesan desde muy chica. Lo que más me atrapa es ver cómo un sistema crece: empezar con una idea, pensarla, diseñarla y verla funcionar. Me gusta todavía más cuando la armé yo, pero también disfruto construir en equipo, donde cada uno aporta su parte.
+Me gusta entender cómo funcionan las cosas por dentro. Lo que más me atrapa es ver cómo un sistema crece: empezar con una idea, pensarla, diseñarla y verla funcionar. Me gusta todavía más cuando la armé yo, pero también disfruto construir en equipo, donde cada uno aporta su parte.
 
 Me gusta resolver **problemas reales**, para personas o para organizaciones. Estudio Ingeniería en Sistemas de Información en la UTN FRC y me estoy enfocando en **backend**.
 
