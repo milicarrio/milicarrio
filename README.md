@@ -43,7 +43,9 @@ Nació de una pregunta que me hago en el súper: ¿conviene el descuento o las c
 `Java 21` `Spring Boot` `PostgreSQL` `Testcontainers` `GitHub Actions` `Render`
 
 ### 2027 · Lo que viene
-Rendir los finales que me quedan, seguir creciendo en backend y empezar una licenciatura complementaria en **inteligencia artificial**.
+Cursar 4.º año de la carrera y nuevas electivas.
+
+**Meta:** estudiar una licenciatura complementaria en **inteligencia artificial**.
 
 ---
 
